@@ -38,7 +38,7 @@ services:
       retries: 10
     # Port DB TIDAK diekspos ke publik; hanya localhost untuk debugging
     ports:
-      - "127.0.0.1:${DB_HOST_PORT:-5463}:5432"
+      - "127.0.0.1:${DB_HOST_PORT:-5563}:5432"
     networks: [ backend ]
 
   api:
